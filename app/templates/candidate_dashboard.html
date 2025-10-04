@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-4">
+  <h3>Candidate Dashboard</h3>
+  <a href="/logout" class="btn btn-outline-secondary">Logout</a>
+</div>
+<div class="card shadow-sm">
+  <div class="card-body">
+    <h5>Analyze Resume vs Job Description</h5>
+    {% if error %}
+      <div class="alert alert-danger">{{ error }}</div>
+    {% endif %}
+    <form method="POST" action="/candidate/analyze" enctype="multipart/form-data">
+      <div class="row g-3">
+        <div class="col-md-6">
+          <label class="form-label">Upload Resume (PDF/DOCX/TXT)</label>
+          <input class="form-control" type="file" name="resume" required>
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">Upload Job Description (PDF/DOCX/TXT)</label>
+          <input class="form-control" type="file" name="job_description" required>
+        </div>
+      </div>
+      <button class="btn btn-primary mt-3">Analyze</button>
+    </form>
+  </div>
+</div>
+{% endblock %}

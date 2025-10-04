@@ -1,0 +1,17 @@
+[
+  "python", "java", "c++", "javascript", "typescript", "react", "angular", "vue",
+  "node", "express", "flask", "django", "fastapi",
+  "sql", "mysql", "postgresql", "sqlite", "nosql", "mongodb", "redis", "elasticsearch",
+  "azure", "aws", "gcp", "docker", "kubernetes", "terraform", "ansible",
+  "nlp", "spacy", "transformers", "huggingface", "pytorch", "tensorflow", "keras",
+  "scikit-learn", "sklearn", "xgboost", "lightgbm", "catboost",
+  "pandas", "numpy", "matplotlib", "seaborn", "plotly", "altair",
+  "airflow", "prefect", "dbt",
+  "spark", "hadoop",
+  "git", "linux", "bash", "jira", "confluence",
+  "communication", "leadership", "teamwork", "problem solving", "agile", "scrum",
+  "rest", "graphql", "grpc",
+  "ci/cd", "jenkins", "github actions", "gitlab ci",
+  "databricks", "snowflake", "bigquery",
+  "tableau", "power bi"
+]
